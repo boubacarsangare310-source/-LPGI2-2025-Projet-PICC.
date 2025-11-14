@@ -1,0 +1,113 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+form {
+    background-color: white;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Style spécial pour le sélecteur de langue */
+#languageSelect {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e74c3c;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 5px;
+    background-color: #fff3f3;
+    font-weight: bold;
+}
+
+#languageSelect:focus {
+    outline: none;
+    border-color: #c0392b;
+    box-shadow: 0 0 5px rgba(231, 76, 60, 0.3);
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #219a52;
+}
+
+button:active {
+    background-color: #1e8449;
+    transform: translateY(1px);
+}
+
+/* Style pour les labels */
+span {
+    display: block;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Animation de transition pour le changement de langue */
+.fade-transition {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.fade-transition.loaded {
+    opacity: 1;
+}
